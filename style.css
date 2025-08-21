@@ -81,22 +81,42 @@ img{
     height: 100px;
 }
 
-/* Media query for tablets and phones */
-@media (max-width: 600px) {
-    .choices {
-        flex-direction: column;
-        align-items: center;
-        gap: 1rem;
-    }
-    .choice img {
-        width: 60px;
-        height: 60px;
-    }
+@media (max-width: 480px) {
     h1 {
-        font-size: 1.2rem;
+        font-size: 1.5rem;
+        height: 3rem;
+        line-height: 3rem;
     }
+
+    .choices {
+        flex-direction: column;  /* stack vertically */
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .choice {
+        height:100px;
+        width:100px;
+    }
+
+    .choice img {
+        width:80px;
+        height:80px;
+    }
+
     .score-board {
-        flex-direction: column;
-        align-items: center;
+        flex-direction: column;  /* scores stacked */
+        font-size: 1.2rem;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    #user-score, #comp-score {
+        font-size: 2rem;
+    }
+
+    #msg {
+        font-size: 1.2rem;
+        padding: 0.5rem;
     }
 }
